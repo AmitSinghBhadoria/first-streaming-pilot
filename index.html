@@ -1,0 +1,26 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adaptive Video Stream</title>
+    <style>
+        video {
+            width: 80%;
+            max-width: 800px;
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+    <!-- 1. Include the dash.js library -->
+    <script src="https://cdn.dashjs.org/latest/dash.all.min.js"></script>
+</head>
+<body>
+    <h1>Adaptive Bitrate Streaming with dash.js</h1>
+    <div>
+        <!-- 2. Update the src to point to the manifest in the output folder -->
+        <video data-dashjs-player autoplay controls src="output/manifest.mpd">
+        </video>
+    </div>
+</body>
+</html>
